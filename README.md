@@ -246,22 +246,6 @@ Supported canned ACLs:
 - `bucket-owner-read`
 - `bucket-owner-full-control`
 
-## Development
-
-### Setup
-
-```bash
-npm install
-```
-
-### Build
-
-```bash
-npm run build
-```
-
-This compiles TypeScript and bundles everything into `dist/index.js` using `@vercel/ncc`.
-
 ## Version References
 
 Users can then reference your action as `predictr-io/url-to-s3@v1` (recommended) or `predictr-io/url-to-s3@v1.0.0` (specific version).
