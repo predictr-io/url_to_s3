@@ -262,18 +262,7 @@ npm run build
 
 This compiles TypeScript and bundles everything into `dist/index.js` using `@vercel/ncc`.
 
-### Release Process
-
-1. Make your changes and commit to main
-2. Create and push a version tag:
-   ```bash
-   git tag -a v1.0.0 -m "Release v1.0.0"
-   git push origin v1.0.0
-   ```
-3. GitHub Actions will automatically:
-   - Build the action
-   - Create a GitHub Release
-   - Update the major version tag (e.g., `v1`)
+## Version References
 
 Users can then reference your action as `predictr-io/url-to-s3@v1` (recommended) or `predictr-io/url-to-s3@v1.0.0` (specific version).
 
